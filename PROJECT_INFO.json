@@ -1,0 +1,16 @@
+{
+  "projectName": "SmartQR",
+  "packageName": "com.example.qrtool",
+  "buildSystem": "Gradle",
+  "minSdk": 24,
+  "targetSdk": 34,
+  "language": "Kotlin",
+  "features": [
+    "Jetpack Compose",
+    "CameraX",
+    "Zxing QR Library",
+    "Material3",
+    "Scoped Storage Saving",
+    "GitHub Actions Ready"
+  ]
+}
